@@ -1,17 +1,26 @@
-# mini_chat
+Mini Chat Application
+Project Name
 
-A new Flutter project.
+Mini Chat Application
 
-## Getting Started
+Technology Used
+Flutter
+Dart
+Features
+Simple and user-friendly interface.
+Chat application design.
+Cross-platform support.
+Fast and responsive application.
+How to Run the Application
+Install Flutter SDK.
+Open the project in Visual Studio Code.
+Open the terminal.
+Run the following command:
+bash
+flutter pub get
+Start the application using:
+bash
+flutter run
+Project Description
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Mini Chat Application is a Flutter-based project developed using Dart. It aims to provide a simple platform for communication through a chat interface.
